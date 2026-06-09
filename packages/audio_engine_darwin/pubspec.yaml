@@ -1,0 +1,28 @@
+name: audio_engine_darwin
+description: AVAudioEngine implementation for macOS and iOS.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.12.1
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+  audio_engine:
+    path: ../audio_engine
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: AudioEngineDarwinPlugin
+      macos:
+        pluginClass: AudioEngineDarwinPlugin
